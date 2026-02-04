@@ -1,0 +1,14 @@
+{
+  "name": "openclaw-gamehub",
+  "private": true,
+  "workspaces": [
+    "apps/hub",
+    "packages/worker"
+  ],
+  "scripts": {
+    "dev:hub": "npm --workspace apps/hub run dev",
+    "build:hub": "npm --workspace apps/hub run build",
+    "lint:hub": "npm --workspace apps/hub run lint",
+    "build:worker": "npm --workspace packages/worker run build"
+  }
+}
